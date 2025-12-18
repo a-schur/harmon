@@ -622,7 +622,7 @@ markdown-it-py==4.0.0 ; implementation_name == 'cpython' and platform_python_imp
     --hash=sha256:87327c59b172c5011896038353a81343b6754500a08cd7a4973bb48c6d578147 \
     --hash=sha256:cb0a2b4aa34f932c007117b194e945bd74e0ec24133ceb5bac59009cda1cb9f3
     # via rich
-markdownify==0.11.6 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+markdownify==1.2.2 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:009b240e0c9f4c8eaf1d085625dcd4011e12f0f8cec55dedf9ea6f7655e49bfe \
     --hash=sha256:ba35fe289d5e9073bcd7d2cad629278fe25f1a93741fcdc0bfb4f009076d8324
     # via harmonbot
