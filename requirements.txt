@@ -1305,7 +1305,7 @@ sqlalchemy==2.0.43 ; implementation_name == 'cpython' and platform_python_implem
     --hash=sha256:f42f23e152e4545157fa367b2435a1ace7571cab016ca26038867eb7df2c3631 \
     --hash=sha256:fe2b3b4927d0bc03d02ad883f402d5de201dbc8894ac87d2e981e7d87430e60d
     # via harmonbot
-srsly==2.5.1 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+srsly==2.5.2 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:58f0736794ce00a71d62a39cbba1d62ea8d5be4751df956e802d147da20ecad7 \
     --hash=sha256:7a8269c40859806d71920396d185f4f38dc985cdb6a28d3a326a701e29a5f629 \
     --hash=sha256:889905900401fefc1032e22b73aecbed8b4251aa363f632b2d1f86fc16f1ad8e \
