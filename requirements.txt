@@ -205,7 +205,7 @@ clarifai-protocol==0.0.25 ; implementation_name == 'cpython' and platform_python
     --hash=sha256:deb50e8b00c16914ba3eee024b9ce122849e36d9315f5480e2238397d867283a \
     --hash=sha256:f47d584f5bb166fd939a75d03aa919d10399d3fed7d1d34be78f3c15aece3a16
     # via clarifai
-click==8.3.0 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+click==8.3.1 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:9b9f285302c6e3064f4330c05f05b81945b2a39544279343e6e7c5f27a9baddc \
     --hash=sha256:e7b8232224eba16f4ebe410c25ced9f7875cb5f3263ffc93cc3e8da705e229c4
     # via
