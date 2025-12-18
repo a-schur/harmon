@@ -1285,7 +1285,7 @@ spacy-loggers==1.0.5 ; implementation_name == 'cpython' and platform_python_impl
     --hash=sha256:196284c9c446cc0cdb944005384270d775fdeaf4f494d8e269466cfa497ef645 \
     --hash=sha256:d60b0bdbf915a60e516cc2e653baeff946f0cfc461b452d11a4d5458c6fe5f24
     # via spacy
-speechrecognition==3.10.1 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+speechrecognition==3.14.4 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:69898b2b0bbd5bc65647c5ef833fe318ad74f02e8a6af5c9fd671933083660bc \
     --hash=sha256:718731886b7836e20a06b9a2c6cace12a9e130971bb6af1b1dd130b22bad9f82
     # via harmonbot
