@@ -79,7 +79,7 @@ dependencies = [
 scripts = ["psycopg[binary]", "rich", "SQLAlchemy"]
 
 [build-system]
-requires = ["setuptools==80.9.0", "setuptools-scm==9.2.0"]
+requires = ["setuptools==80.9.0", "setuptools-scm==9.2.2"]
 build-backend = "setuptools.build_meta"
 
 [dependency-groups]
