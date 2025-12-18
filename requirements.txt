@@ -639,7 +639,7 @@ markupsafe==3.0.2 ; implementation_name == 'cpython' and platform_python_impleme
     --hash=sha256:d8213e09c917a951de9d09ecee036d5c7d36cb6cb7dbaece4c71a60d79fb9798 \
     --hash=sha256:ee55d3edf80167e48ea11a923c7386f4669df67d7994554387f84e7d8b0a2bf0
     # via jinja2
-matplotlib==3.10.6 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+matplotlib==3.10.8 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:4d6ca6ef03dfd269f4ead566ec6f3fb9becf8dab146fb999022ed85ee9f6b3eb \
     --hash=sha256:6f4a69196e663a41d12a728fab8751177215357906436804217d6d9cf0d4d6cf \
     --hash=sha256:7bac38d816637343e53d7185d0c66677ff30ffb131044a81898b5792c956ba76 \
