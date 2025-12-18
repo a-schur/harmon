@@ -740,7 +740,7 @@ numexpr==2.13.0 ; implementation_name == 'cpython' and platform_python_implement
     --hash=sha256:f41d5ca0a241155e67d4ba232d2418350fcced70010ad0a3836fb3b7240daf00 \
     --hash=sha256:fb7535c7e5dbbe1b8288a5c9e1c3187c97687bb7da6f8937b1a062d636e17655
     # via harmonbot
-numpy==2.3.3 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+numpy==2.3.5 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:0ffc4f5caba7dfcbe944ed674b7eef683c7e94874046454bb79ed7ee0236f59d \
     --hash=sha256:1e02c7159791cd481e1e6d5ddd766b62a4d5acf8df4d4d1afe35ee9c5c33a41e \
     --hash=sha256:2e267c7da5bf7309670523896df97f93f6e469fb931161f483cd6882b3b1a5dc \
