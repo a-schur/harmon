@@ -1482,7 +1482,7 @@ wolframalpha==5.1.3 ; implementation_name == 'cpython' and platform_python_imple
     --hash=sha256:549b44e64595c5845be4c94f2b306a84832157bef422b20937cbca44b48ee117 \
     --hash=sha256:56226efeca0f55acec5e17dd2f6537a178d0bf4feec4df0615165e2968bb49b8
     # via harmonbot
-wordcloud==1.9.3 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+wordcloud==1.9.4 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:103c9b0465e1cf5b7a38b49ab1c3a0b0301762fa56602ac79287f9d22b46ade3 \
     --hash=sha256:6e33328044db5c01487f2a3a023b5476947942dacd6a5dc8c217fa039f6c5bd9 \
     --hash=sha256:6f5499e6360219e61808dc0d2b00cd5104f78a82d2ae8f7986df04731713835f \
