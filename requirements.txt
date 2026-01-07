@@ -393,9 +393,9 @@ google-api-core==2.25.1 ; implementation_name == 'cpython' and platform_python_i
     #   google-cloud-core
     #   google-cloud-translate
     #   harmonbot
-google-auth==2.41.0 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
-    --hash=sha256:c9d7b534ea4a5d9813c552846797fafb080312263cd4994d6622dd50992ae101 \
-    --hash=sha256:d8bed9b53ab63b7b0374656b8e1bef051f95bb14ecc0cf21ba49de7911d62e09
+google-auth==2.47.0 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+    --hash=sha256:833229070a9dfee1a353ae9877dcd2dec069a8281a4e72e72f77d4a70ff945da \
+    --hash=sha256:c516d68336bfde7cf0da26aab674a36fedcf04b37ac4edd59c597178760c3498
     # via
     #   google-api-core
     #   google-cloud-core
