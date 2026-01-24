@@ -197,13 +197,37 @@ clarifai-grpc==11.8.1 ; implementation_name == 'cpython' and platform_python_imp
     # via
     #   clarifai
     #   clarifai-protocol
-clarifai-protocol==0.0.25 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
-    --hash=sha256:9b27a7928d5996a05d8d09e90de85a8246e68cb9638e9a379739470af4862a55 \
-    --hash=sha256:9ecd8a2f7ead7857d5ce2f129e9892326bf998f3db7796c16fd063a867d2d42f \
-    --hash=sha256:a6466492d0eedd87064800d7947521314176f22b2a2713e5edc6fd803ab7ddfb \
-    --hash=sha256:b4ffd64727bf3fee211d5f254e91183ec75a729e2b8c28687f25b820e8814e30 \
-    --hash=sha256:deb50e8b00c16914ba3eee024b9ce122849e36d9315f5480e2238397d867283a \
-    --hash=sha256:f47d584f5bb166fd939a75d03aa919d10399d3fed7d1d34be78f3c15aece3a16
+clarifai-protocol==0.0.46 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+    --hash=sha256:07dc5e38760e2fe3e6a8b34d3661fb21de8723775959f8931fd54d5fb80a1f4f \
+    --hash=sha256:08ea6d4e2c9f920ca01a58b7b90b3a9034d9fa8761836eb491ee73087874a30a \
+    --hash=sha256:0c91a9d73804fdddeabe2c7154a5bd7cc3c5c91a1108ae070f59d58f3cf44dea \
+    --hash=sha256:0eb1dd3c395d4f897fe5c227d53048050593b6c83734669de7edcaaea51e5ee2 \
+    --hash=sha256:199b3a2806538189e726ab7fc48fd2d406e981fbedce908813349b1f86ded054 \
+    --hash=sha256:1ad5b38ba3ed94bf1684bf09c2cca3cd2e69390094c476dbb73d6e2e977a6287 \
+    --hash=sha256:1ae66f0f2d06dba0a7f0f68737c11868bfc691419c92dea5c41b90c726ac2217 \
+    --hash=sha256:21f795780ef186a29ff1954864db0ef4c0cdea869a0338912ec1c5be637a31d1 \
+    --hash=sha256:29d842d1a448be6d69d1ea544cb0264c9b1af5d414a6309d31e7a72459a25762 \
+    --hash=sha256:4a98f9f7886fca7cc9cbb6d55743c079eab756e71c1ff87b1e42b7f8b6c0dd5f \
+    --hash=sha256:4d33ae3cd2cc740c41b645dd0f7e0071fd90fb7d4106327b7b0e211ca7dda922 \
+    --hash=sha256:4ed36e819c7292462078782c3c5d4d8b429a35156986c216071d3d5f860fa537 \
+    --hash=sha256:504d932921ec18a812fb4ac496875f2ecc668e7b28a5c4349dbd77bee3fef208 \
+    --hash=sha256:599982ae913500e004658524585b0e9dd7a8303bddd88501e38d8329e3bb9e3b \
+    --hash=sha256:5e91d76e511883221a8d0c693f0e42e67a264a202dda336ea6abb191f44aa169 \
+    --hash=sha256:5eb9e401117bb093a26b297acf68c8d28236a43f61514c417b62b356ac89909e \
+    --hash=sha256:6704cb7fd2aafc0894932d3cf98bdc9070f336ff2658c52360d22be37436e56f \
+    --hash=sha256:69cefb3c3ba0f9413ff0aebd1f6ee03c4ccd7c339b73c8beb87e651ea35da2c4 \
+    --hash=sha256:6ef19771abddb951060e2724157dc47b3472fb77f3b07260c6e503aef8208825 \
+    --hash=sha256:7c2be367d47d88feb0f19a69f876bc0affd083c9ab7e6fc26c99c450dce8984f \
+    --hash=sha256:90de417fc569118c76c9eeddaa31a5153d02454e166c9334a80c64d9664ad5ee \
+    --hash=sha256:9cc5ba39fb1207f6cf0c966806f765b4dbb635915e435a08e9a234cfb48c6c04 \
+    --hash=sha256:a7fafe5b91ef947886d9237423061bec63363ba0b348bcc743c725e0c95af869 \
+    --hash=sha256:b6c1f3c822fb69e9592946890db1470e7a3fa53b77afb8df93aa70cb6159b760 \
+    --hash=sha256:bbaa440d532f65f709406f1eb613109732138be508327bdf2646a6543c09bbe1 \
+    --hash=sha256:bbfd7bfb9b9b1e7aa4b8738cd3107d1325a08b576f2eb00a06c46561895052ab \
+    --hash=sha256:cd7e5373421ba0df7b15cced7e97b468587d1fc498bfbb82b9134afab928894e \
+    --hash=sha256:eba014660f5987c3e456d3fb210345226f29888e5a415a59184428c626cee11c \
+    --hash=sha256:ed51af5763d1aceef768e8de32ff1a4ccc3638968dabe08cf581c815b8765d04 \
+    --hash=sha256:ef5843e7f62a9a5936d4359540d141d149e812b10ad871b9292cfcde6439e61a
     # via clarifai
 click==8.3.0 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:9b9f285302c6e3064f4330c05f05b81945b2a39544279343e6e7c5f27a9baddc \
