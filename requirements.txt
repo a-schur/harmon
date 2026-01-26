@@ -123,9 +123,9 @@ brotli==1.1.0 ; implementation_name == 'cpython' and platform_python_implementat
     # via
     #   discord-py
     #   yt-dlp
-cachetools==5.3.2 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
-    --hash=sha256:086ee420196f7b2ab9ca2db2520aca326318b68fe5ba8bc4d49cca91add450f2 \
-    --hash=sha256:861f35a13a451f94e301ce2bec7cac63e881232ccce7ed67fab9b5df4d3beaa1
+cachetools==6.2.5 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+    --hash=sha256:6d8bfbba1ba94412fb9d9196c4da7a87e9d4928fffc5e93542965dca4740c77f \
+    --hash=sha256:db3ae5465e90befb7c74720dd9308d77a09b7cf13433570e07caa0845c30d5fe
     # via google-auth
 catalogue==2.0.10 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:4f56daa940913d3f09d589c191c74e5a6d51762b3a9e37dd53b7437afd6cda15 \
