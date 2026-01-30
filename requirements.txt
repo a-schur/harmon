@@ -191,9 +191,9 @@ clarifai==11.5.0 ; implementation_name == 'cpython' and platform_python_implemen
     # via
     #   clarifai-protocol
     #   harmonbot
-clarifai-grpc==11.8.1 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
-    --hash=sha256:5183209268560fcd9573b6f2df085eba3e738db37f01e0de47d8bec90855a4b9 \
-    --hash=sha256:a36802bf0f48ab31c3c1268fdbbb2481e4a6330f2fc74fcbdd546d9f2f942e49
+clarifai-grpc==12.0.12 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+    --hash=sha256:05ac5552ea10bb6d648a5417dedacf00e81b261f2e5125063de8278fc6829f47 \
+    --hash=sha256:ead21f3a8bbac87bc2a6b2e2ddf11f804daecfc4fc04ec913e5ba7390f69b370
     # via
     #   clarifai
     #   clarifai-protocol
