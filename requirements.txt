@@ -535,9 +535,9 @@ jaraco-stream==3.0.4 ; implementation_name == 'cpython' and platform_python_impl
     --hash=sha256:41cec12393ab733870b54e3683564b95e68b82017428fcec56324f70e64c47c6 \
     --hash=sha256:e2bc5028e721ed2cc852b96ec9a33f2b7664e9b2dbf87eefbe617d126641934b
     # via irc
-jaraco-text==4.0.0 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
-    --hash=sha256:08de508939b5e681b14cdac2f1f73036cd97f6f8d7b25e96b8911a9a428ca0d1 \
-    --hash=sha256:5b71fecea69ab6f939d4c906c04fee1eda76500d1641117df6ec45b865f10db0
+jaraco-text==4.1.0 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+    --hash=sha256:389bbde1244fec831d06108197e097a8facf49f8104b3c309c3813aff86904f2 \
+    --hash=sha256:d69b22dec062a6fcbcffef67205cbd20258c48df2d417b35185fa0fd8dd860ff
     # via
     #   irc
     #   jaraco-collections
