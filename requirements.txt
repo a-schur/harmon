@@ -962,9 +962,9 @@ pycares==4.11.0 ; implementation_name == 'cpython' and platform_python_implement
     --hash=sha256:f4695153333607e63068580f2979b377b641a03bc36e02813659ffbea2b76fe2 \
     --hash=sha256:ff3d25883b7865ea34c00084dd22a7be7c58fd3131db6b25c35eafae84398f9d
     # via aiodns
-pycountry==23.12.11 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
-    --hash=sha256:00569d82eaefbc6a490a311bfa84a9c571cff9ddbf8b0a4f4e7b4f868b4ad925 \
-    --hash=sha256:2ff91cff4f40ff61086e773d61e72005fe95de4a57bfc765509db05695dc50ab
+pycountry==26.2.16 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+    --hash=sha256:115c4baf7cceaa30f59a4694d79483c9167dbce7a9de4d3d571c5f3ea77c305a \
+    --hash=sha256:5b6027d453fcd6060112b951dd010f01f168b51b4bf8a1f1fc8c95c8d94a0801
     # via harmonbot
 pycparser==2.23 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:78816d4f24add8f10a06d6f05b4d424ad9e96cfebf68a4ddc99c65c0720d00c2 \
