@@ -185,9 +185,9 @@ charset-normalizer==3.3.2 ; implementation_name == 'cpython' and platform_python
 chess==1.11.2 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
     --hash=sha256:a8b43e5678fdb3000695bdaa573117ad683761e5ca38e591c4826eba6d25bb39
     # via harmonbot
-clarifai==11.5.0 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
-    --hash=sha256:21b46eabe0043c2aac8896a34311ae5dab1d413a2d0de534e8768046560240d7 \
-    --hash=sha256:9da105f3b86810adcfb4660a3f4449ea13dac737af3eb71288ef3fbaf0b6ef4b
+clarifai==12.2.1 ; implementation_name == 'cpython' and platform_python_implementation != 'PyPy' \
+    --hash=sha256:a540a12eaeb5099871a3441a45a308e17320b7b152ddf8db4d8a1a11abfcf6dd \
+    --hash=sha256:a80598b16b0c1ad3e38f62199a7754a1e90e1ff4424c9a20ac81fbeaa9b4e44e
     # via
     #   clarifai-protocol
     #   harmonbot
